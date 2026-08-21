@@ -1,11 +1,11 @@
 # Hi 👋, I'm Rehan Khalid
 
-### Data Engineer | Data Science Graduate
+### Data Engineer | Data Scientist
 
-* 🔭 I'm currently working on **ETL Pipelines, Data Warehousing, and Cloud Data Engineering**
+* 🔭 I'm currently working on **ETL Pipelines, Data Warehousing, Cloud Data Engineering, and Power BI Dashboards**
 * 🌱 I'm currently learning **Databricks, Snowflake, and Microsoft Azure for Cloud Data Engineering**
-* 👯 I'm looking to collaborate on **Data Engineering, ETL, Data Analytics, and Machine Learning Projects**
-* 💬 Ask me about **Python, SQL, ETL, Apache Airflow, Docker, MySQL, Snowflake, Databricks, Azure, PySpark, Power BI, and Machine Learning**
+* 👯 I'm looking to collaborate on **Data Engineering, Data Science, Machine Learning, Data Analysis, and Business Intelligence Projects**
+* 💬 Ask me about **Python, SQL, ETL, Apache Airflow, Docker, MySQL, Snowflake, Databricks, Azure, PySpark, Power BI, Machine Learning, and Data Science**
 * 📫 How to reach me **[rehankhalid156@gmail.com](mailto:rehankhalid156@gmail.com)**
 * ⚡ Fun fact **I enjoy learning new tools and technologies in Data Engineering and Data Science**
 * 👨‍💻 All of my projects are available at **https://github.com/rehankhalid156**
@@ -24,6 +24,8 @@
 <h3 align="left">Languages and Tools:</h3>
 
 <p align="left">
+
+<!-- Data Engineering -->
 
 <a href="https://www.python.org/" target="_blank">
 <img src="https://skillicons.dev/icons?i=py" alt="python" width="40" height="40"/>
@@ -53,12 +55,16 @@
 <img src="https://skillicons.dev/icons?i=azure" alt="microsoft azure" width="40" height="40"/>
 </a>
 
-<a href="https://databricks.com/" target="_blank">
+<a href="https://www.databricks.com/" target="_blank">
 <img src="https://skillicons.dev/icons?i=databricks" alt="databricks" width="40" height="40"/>
 </a>
 
 <a href="https://spark.apache.org/" target="_blank">
 <img src="https://skillicons.dev/icons?i=spark" alt="pyspark" width="40" height="40"/>
+</a>
+
+<a href="https://www.mongodb.com/" target="_blank">
+<img src="https://skillicons.dev/icons?i=mongodb" alt="mongodb" width="40" height="40"/>
 </a>
 
 <a href="https://git-scm.com/" target="_blank">
@@ -68,6 +74,8 @@
 <a href="https://github.com/" target="_blank">
 <img src="https://skillicons.dev/icons?i=github" alt="github" width="40" height="40"/>
 </a>
+
+<!-- Data Science & Analytics -->
 
 <a href="https://jupyter.org/" target="_blank">
 <img src="https://skillicons.dev/icons?i=jupyter" alt="jupyter" width="40" height="40"/>
@@ -81,28 +89,85 @@
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pandas/pandas-original.svg" alt="pandas" width="40" height="40"/>
 </a>
 
-<a href="https://powerbi.microsoft.com/" target="_blank">
-<img src="https://skillicons.dev/icons?i=powerbi" alt="power bi" width="40" height="40"/>
+<a href="https://matplotlib.org/" target="_blank">
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/matplotlib/matplotlib-original.svg" alt="matplotlib" width="40" height="40"/>
+</a>
+
+<a href="https://seaborn.pydata.org/" target="_blank">
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" alt="seaborn" width="40" height="40"/>
 </a>
 
 <a href="https://scikit-learn.org/" target="_blank">
 <img src="https://skillicons.dev/icons?i=scikitlearn" alt="scikit-learn" width="40" height="40"/>
 </a>
 
+<a href="https://www.tensorflow.org/" target="_blank">
+<img src="https://skillicons.dev/icons?i=tensorflow" alt="tensorflow" width="40" height="40"/>
+</a>
+
+<a href="https://pytorch.org/" target="_blank">
+<img src="https://skillicons.dev/icons?i=pytorch" alt="pytorch" width="40" height="40"/>
+</a>
+
+<!-- Business Intelligence -->
+
+<a href="https://powerbi.microsoft.com/" target="_blank">
+<img src="https://skillicons.dev/icons?i=powerbi" alt="power bi" width="40" height="40"/>
+</a>
+
 </p>
 
 ## 🛠️ Core Skills
 
-* **Data Engineering:** ETL Pipelines, Data Warehousing, Data Transformation, Workflow Orchestration
-* **Programming:** Python, SQL
-* **Cloud & Data Platforms:** Microsoft Azure, Databricks, Snowflake
-* **Big Data:** Apache Spark / PySpark
-* **Orchestration & Containers:** Apache Airflow, Docker
-* **Databases:** MySQL, PostgreSQL, MongoDB
-* **Data Analysis:** Pandas, NumPy, Matplotlib, Seaborn
-* **Business Intelligence:** Power BI, DAX, Data Modeling
-* **Machine Learning:** Scikit-learn, TensorFlow, PyTorch
-* **Tools:** Git, GitHub, Jupyter Notebook, VS Code
+### 🔹 Data Engineering
+
+* ETL Pipelines
+* Data Warehousing
+* Data Transformation
+* Workflow Orchestration
+* Data Integration
+* Apache Airflow
+* Docker
+* Apache Spark / PySpark
+* Snowflake
+* Databricks
+* Microsoft Azure
+
+### 🔹 Databases
+
+* MySQL
+* PostgreSQL
+* MongoDB
+* SQL
+
+### 🔹 Data Science & Analytics
+
+* Python
+* Pandas
+* NumPy
+* Matplotlib
+* Seaborn
+* Exploratory Data Analysis (EDA)
+* Statistical Analysis
+* Machine Learning
+* Scikit-learn
+* TensorFlow
+* PyTorch
+
+### 🔹 Business Intelligence
+
+* Power BI
+* DAX
+* Data Modeling
+* Interactive Dashboards
+* Data Visualization
+
+### 🔹 Tools & Version Control
+
+* Git
+* GitHub
+* Jupyter Notebook
+* VS Code
 
 ## 🌐 Socials
 
